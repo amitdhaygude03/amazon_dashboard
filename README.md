@@ -1,6 +1,7 @@
 # 🛍️ Amazon Store Sales Dashboard
 
-![Amazon Store Sales Dashboard](https://github.com/amitdhaygude03/amazon-store-sales-dashboard/blob/main/Screenshot%202025-10-24%20134757.jpg)
+image : ![Screenshot 2025-10-24 134757](https://github.com/user-attachments/assets/615d1c85-4eb8-4622-b203-720fadd505a8)
+
 
 ## 📊 Project Overview
 The **Amazon Store Sales Dashboard** is a comprehensive **Power BI** project designed to analyze and visualize sales performance across multiple dimensions such as product categories, regions, profit trends, and customer segments.  
